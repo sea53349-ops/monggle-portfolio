@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>몽글 스튜디오 | 일러스트레이터 포트폴리오</title>
+  <meta name="description" content="따뜻하고 포근한 수채화 일러스트를 그리는 일러스트레이터 한솜이의 포트폴리오" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 상단 메뉴 -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">🐾 몽글 스튜디오</a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">홈</a></li>
+        <li><a href="#about" class="nav-link">소개</a></li>
+        <li><a href="#works" class="nav-link">작업물</a></li>
+        <li><a href="#contact" class="nav-link">문의</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. 메인 -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <p class="hero-badge">✏️ Illustrator · Designer</p>
+          <h1>안녕하세요!<br /><span class="highlight">포근한 그림</span>을 그리는<br />한솜이입니다</h1>
+          <p class="hero-desc">일상의 작고 다정한 순간을 수채화 일러스트로 담아요.<br />그림책, 브랜드 캐릭터, 굿즈 디자인을 작업합니다.</p>
+          <div class="hero-buttons">
+            <a href="#works" class="btn btn-primary">작업물 보기</a>
+            <a href="#contact" class="btn btn-outline">작업 문의하기</a>
+          </div>
+        </div>
+        <div class="hero-image reveal">
+          <div class="blob"></div>
+          <img src="images/hero.jpg" alt="빨간 베레모를 쓰고 붓을 든 강아지 마스코트" />
+          <span class="float-deco deco-1">🎨</span>
+          <span class="float-deco deco-2">💛</span>
+          <span class="float-deco deco-3">✨</span>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="아래로 스크롤">↓</a>
+    </section>
+
+    <!-- 2. 소개 -->
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <p class="section-sub reveal">그림으로 마음을 따뜻하게 만드는 사람</p>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="images/about.jpg" alt="이젤 앞에서 그림을 그리는 강아지" loading="lazy" />
+          </div>
+          <div class="about-text reveal">
+            <h3>몽글몽글한 그림을 좋아해요 🐶</h3>
+            <p>
+              어릴 적부터 강아지와 함께 자라며 동물 그림을 그려 왔어요.
+              지금은 <strong>몽글 스튜디오</strong>라는 이름으로 그림책 일러스트와
+              브랜드 캐릭터 작업을 하고 있습니다.
+            </p>
+            <p>보는 사람이 피식 웃을 수 있는, 오래 곁에 두고 싶은 그림을 그리는 것이 목표예요.</p>
+
+            <ul class="about-facts">
+              <li><span>🎓</span> 시각디자인 전공</li>
+              <li><span>📚</span> 그림책 일러스트 5권</li>
+              <li><span>🏷️</span> 브랜드 협업 20+</li>
+            </ul>
+
+            <h4>Skills</h4>
+            <div class="skills">
+              <div class="skill">
+                <div class="skill-head"><span>수채화 일러스트</span><span>95%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-level="95"></div></div>
+              </div>
+              <div class="skill">
+                <div class="skill-head"><span>캐릭터 디자인</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+              </div>
+              <div class="skill">
+                <div class="skill-head"><span>Procreate · Photoshop</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+              </div>
+              <div class="skill">
+                <div class="skill-head"><span>굿즈 · 패키지 디자인</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 작업물 -->
+    <section class="section works" id="works">
+      <div class="container">
+        <h2 class="section-title reveal">Works</h2>
+        <p class="section-sub reveal">카드를 누르면 크게 볼 수 있어요</p>
+
+        <div class="filters reveal" role="tablist" aria-label="작업물 분류">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="book">그림책</button>
+          <button class="filter-btn" data-filter="brand">브랜딩</button>
+          <button class="filter-btn" data-filter="poster">포스터</button>
+        </div>
+
+        <div class="works-grid" id="worksGrid">
+          <article class="work-card reveal" data-category="brand" tabindex="0">
+            <div class="work-thumb"><img src="images/work-cafe.jpg" alt="비 오는 거리의 작은 카페와 고양이들" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-brand">브랜딩</span><h3>비 오는 날의 카페</h3><p>동네 카페 브랜드 메인 일러스트</p></div>
+          </article>
+          <article class="work-card reveal" data-category="poster" tabindex="0">
+            <div class="work-thumb"><img src="images/work-balloons.jpg" alt="파스텔 산 위를 떠다니는 열기구들" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-poster">포스터</span><h3>열기구 여행</h3><p>봄 축제 홍보 포스터</p></div>
+          </article>
+          <article class="work-card reveal" data-category="book" tabindex="0">
+            <div class="work-thumb"><img src="images/work-bunny.jpg" alt="버섯 아래에서 책을 읽는 토끼" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-book">그림책</span><h3>버섯 아래 책방</h3><p>그림책 『토끼의 작은 숲』 표지</p></div>
+          </article>
+          <article class="work-card reveal" data-category="book" tabindex="0">
+            <div class="work-thumb"><img src="images/work-whale.jpg" alt="분홍 노을 구름 속을 헤엄치는 고래" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-book">그림책</span><h3>구름 고래</h3><p>그림책 『하늘을 나는 고래』 삽화</p></div>
+          </article>
+          <article class="work-card reveal" data-category="brand" tabindex="0">
+            <div class="work-thumb"><img src="images/work-bakery.jpg" alt="빵과 꽃 화분이 있는 작은 빵집" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-brand">브랜딩</span><h3>작은 빵집</h3><p>베이커리 패키지 · 간판 일러스트</p></div>
+          </article>
+          <article class="work-card reveal" data-category="poster" tabindex="0">
+            <div class="work-thumb"><img src="images/work-picnic.jpg" alt="벚꽃 아래에서 소풍을 즐기는 여우와 곰" loading="lazy" /></div>
+            <div class="work-info"><span class="tag tag-poster">포스터</span><h3>벚꽃 피크닉</h3><p>봄 시즌 굿즈 · 엽서 디자인</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 문의 -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <p class="section-sub reveal">함께 그리고 싶은 이야기가 있다면 편하게 연락 주세요 💌</p>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="info-card"><span class="info-icon">📧</span><div><h4>이메일</h4><a href="mailto:hello@monggle.example">hello@monggle.example</a></div></div>
+            <div class="info-card"><span class="info-icon">📸</span><div><h4>인스타그램</h4><a href="#" onclick="return false;">@monggle_studio</a></div></div>
+            <div class="info-card"><span class="info-icon">📍</span><div><h4>작업실</h4><p>서울시 마포구 연남동 (방문은 예약제)</p></div></div>
+            <div class="info-card"><span class="info-icon">⏰</span><div><h4>답장 시간</h4><p>평일 10:00 – 18:00, 1~2일 이내</p></div></div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">이름</label>
+              <input type="text" id="name" name="name" placeholder="홍길동" required />
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">이메일</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <small class="error-msg"></small>
+            </div>
+            <div class="form-row">
+              <label for="type">문의 종류</label>
+              <select id="type" name="type">
+                <option>그림책 일러스트</option>
+                <option>브랜드 · 캐릭터</option>
+                <option>포스터 · 굿즈</option>
+                <option>기타</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">내용</label>
+              <textarea id="message" name="message" rows="5" placeholder="프로젝트 내용, 일정, 예산 등을 알려 주세요" required></textarea>
+              <small class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">보내기 🐾</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 몽글 스튜디오 · All illustrations generated with Google Flow</p>
+    <a href="#home" class="to-top" aria-label="맨 위로">▲</a>
+  </footer>
+
+  <!-- 라이트박스 -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="작업물 크게 보기">
+    <button class="lb-close" id="lbClose" aria-label="닫기">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="이전">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="다음">›</button>
+  </div>
+
+  <!-- 토스트 -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
